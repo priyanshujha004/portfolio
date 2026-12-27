@@ -65,4 +65,9 @@ As the full-stack developer, I designed and implemented the core application wor
 
 #### 2. JWT Authentication with Secure Cookies
 
-- **Decision:** Used JWT-based authentication with secure cookies for
+- **Decision:** Used JWT-based authentication with secure cookies for handling authenticated user sessions and protecting application endpoints.
+- **Rationale:** Authentication tokens need to be transmitted and stored carefully. Using cookies with appropriate security attributes helps reduce exposure of tokens to client-side scripts and supports safer browser-based authentication. JWTs also allow the backend to verify authenticated requests and apply authorization rules to protected routes.
+- **Outcome:** Implemented a centralized authentication flow for protected application workflows, with role-based access for patient and doctor functionality. This keeps authentication and authorization concerns in the backend rather than relying on frontend route restrictions alone.
+
+The use of cookies also requires appropriate security configuration, including `HttpOnly`, `Secure`, and `SameSite` attributes, alongside suitable cross-origin and credential handling between the frontend and backend.
+'''
