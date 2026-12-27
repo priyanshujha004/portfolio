@@ -59,7 +59,7 @@ interface Props {
 }
 
 export function DeveloperActivitySection({ stats }: Props) {
-  const [activeTab, setActiveTab] = useState<"coding" | "github">("coding");
+  const [activeTab, setActiveTab] = useState<"coding" | "github">("github");
   const scrollRef = useRef<HTMLDivElement>(null);
 
   const codingStats = stats.coding;
@@ -144,24 +144,13 @@ export function DeveloperActivitySection({ stats }: Props) {
 
             {failedSources.length > 0 && (
               <span className="ml-2 text-yellow-600/80">
-                · {failedSources.join(", ")} unavailable
+                · {failedSources.join(", ")} Unavailable
               </span>
             )}
           </p>
         </div>
 
         <div className="flex items-center gap-1 rounded border border-[#2A2A2A] bg-[#0A0A0A] p-0.5 w-full sm:w-auto">
-          <button
-            type="button"
-            onClick={() => setActiveTab("coding")}
-            className={`flex-1 sm:flex-initial text-center rounded px-3 py-1.5 text-xs font-medium transition-colors min-h-[36px] flex items-center justify-center ${activeTab === "coding"
-              ? "bg-white !text-black font-semibold"
-              : "text-[#A3A3A3] hover:text-white"
-              }`}
-          >
-            Coding Platforms
-          </button>
-
           <button
             type="button"
             onClick={() => setActiveTab("github")}
@@ -171,6 +160,17 @@ export function DeveloperActivitySection({ stats }: Props) {
               }`}
           >
             GitHub Activity
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setActiveTab("coding")}
+            className={`flex-1 sm:flex-initial text-center rounded px-3 py-1.5 text-xs font-medium transition-colors min-h-[36px] flex items-center justify-center ${activeTab === "coding"
+              ? "bg-white !text-black font-semibold"
+              : "text-[#A3A3A3] hover:text-white"
+              }`}
+          >
+            Coding Platforms
           </button>
         </div>
       </div>
@@ -336,11 +336,11 @@ export function DeveloperActivitySection({ stats }: Props) {
 
           <div className="flex items-center gap-1.5 font-mono text-[11px]">
             <span>Less</span>
-            <span className="h-2.5 w-2.5 rounded-[2px] bg-[#141414]" />
-            <span className="h-2.5 w-2.5 rounded-[2px] bg-[#2A2A2A]" />
-            <span className="h-2.5 w-2.5 rounded-[2px] bg-[#555555]" />
-            <span className="h-2.5 w-2.5 rounded-[2px] bg-[#999999]" />
-            <span className="h-2.5 w-2.5 rounded-[2px] bg-white" />
+            <span className="h-2.5 w-2.5 rounded-[2px] bg-[#161B22]" />
+            <span className="h-2.5 w-2.5 rounded-[2px] bg-[#0E4429]" />
+            <span className="h-2.5 w-2.5 rounded-[2px] bg-[#006D32]" />
+            <span className="h-2.5 w-2.5 rounded-[2px] bg-[#26A641]" />
+            <span className="h-2.5 w-2.5 rounded-[2px] bg-[#39D353]" />
             <span>More</span>
           </div>
         </div>
@@ -351,7 +351,7 @@ export function DeveloperActivitySection({ stats }: Props) {
 
             {codingStats.sources?.leetcode === "failed" ? (
               <span className="rounded border border-[#222222] bg-[#141414] px-2 py-0.5 text-yellow-700/70">
-                LeetCode: unavailable
+                LeetCode: Unavailable
               </span>
             ) : (
               <span className="rounded border border-[#222222] bg-[#141414] px-2 py-0.5">
@@ -367,7 +367,7 @@ export function DeveloperActivitySection({ stats }: Props) {
 
             {codingStats.sources?.codechef === "failed" ? (
               <span className="rounded border border-[#222222] bg-[#141414] px-2 py-0.5 text-yellow-700/70">
-                CodeChef: unavailable
+                CodeChef: Unavailable
               </span>
             ) : (
               <span className="rounded border border-[#222222] bg-[#141414] px-2 py-0.5">
