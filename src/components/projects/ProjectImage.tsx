@@ -47,7 +47,7 @@ export function ProjectImage({
         </div>
 
         <span className="text-[11px] text-[#737373] font-mono mt-2">
-          Preview coming soon
+          Preview Coming Soon
         </span>
       </div>
     );

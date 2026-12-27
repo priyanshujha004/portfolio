@@ -1,0 +1,107 @@
+---
+title: "CineVault"
+order: 2
+summary: "Backend-First Full-Stack Movie Discovery Platform"
+description: "A movie discovery platform built to explore backend engineering concepts, featuring easy movie browsing, filtered discovery, and a random movie picker, with a React frontend and Node.js backend."
+category: "Full Stack"
+status: "Production Deployment"
+stack: ["React", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Docker", "Tailwind CSS"]
+architecture: "React frontend built with Vite communicates with a Node.js and Express API using Axios. The backend uses MongoDB through Mongoose for data persistence, JWT-based access and refresh token configuration for authentication, and middleware for security and request handling. Docker Compose defines the frontend and backend services for local development."
+metrics:
+  - label: "Application Layers"
+    value: "Frontend + Backend"
+  - label: "Authentication"
+    value: "JWT Access + Refresh"
+  - label: "Movie Discovery"
+    value: "Search + Filters"
+  - label: "Deployment"
+    value: "Live on Vercel"
+image: "/images/projects/cinevault.jpeg"
+liveUrl: "https://cinevaultfilms.vercel.app/"
+repoUrl: "https://github.com/priyanshujha004/netflix-clone"
+featured: true
+---
+
+### Project Overview
+
+CineVault is a full-stack movie discovery platform inspired by streaming services. It gives users a convenient way to explore movies, narrow down their choices through filters, and use a random movie picker when they are unsure what to watch.
+
+The project started with a backend-first objective: I wanted to learn how server-side applications work by building one around a practical use case. I focused on understanding API development, database connectivity, authentication, request handling, and the separation of frontend and backend responsibilities. The user interface was developed later, turning the backend learning project into a complete application that I could deploy and share.
+
+### Motivation & Problem
+
+Choosing a movie can involve browsing through large catalogs without a clear idea of what to watch. I wanted CineVault to make that discovery process simpler while giving me a practical project through which to learn backend development.
+
+The application focuses on three user-facing capabilities:
+
+1. **Easy Movie Browsing:** Provides a straightforward interface for exploring the available movie collection.
+2. **Filtered Movie Discovery:** Helps users narrow down movie choices using available filters instead of browsing the entire collection manually.
+3. **Random Movie Picker:** Offers a way to discover a movie at random when users cannot decide what to watch.
+
+Beyond the user experience, the project gave me a reason to work through the core responsibilities of a backend and understand how the different parts of a full-stack application fit together.
+
+### My Role & Contribution
+
+I worked across the backend and frontend, with backend engineering as the primary learning objective.
+
+- **Developed the Backend:** Built the server-side application using Node.js and Express, learning how to organize and handle API requests.
+- **Integrated MongoDB:** Configured MongoDB connectivity and used Mongoose to work with application data through models and database operations.
+- **Explored Authentication:** Implemented JWT-related authentication configuration with access and refresh token secrets, and explored password-hashing and cookie-handling dependencies.
+- **Added Backend Middleware:** Worked with middleware and security-related packages such as CORS, Helmet, cookie-parser, and express-rate-limit.
+- **Built Movie Discovery Experiences:** Developed the frontend experience for browsing movies, applying available filters, and picking a random movie.
+- **Connected Frontend and Backend:** Used Axios to make API requests and kept the client-side interface separate from server-side responsibilities.
+- **Containerized Local Development:** Configured Docker Compose to define and run the frontend and backend services together.
+- **Built and Deployed the UI:** Developed the user-facing interface after the backend-focused work and deployed the application on Vercel.
+
+### Technical Architecture & Data Flow
+
+CineVault follows a separated frontend-backend structure:
+
+1. **User Interaction:** Users browse the movie collection, apply filters, or use the random movie picker through the React interface.
+2. **Frontend Request:** The frontend uses Axios to communicate with the backend API where server-side data or operations are required.
+3. **API Layer:** Express handles incoming requests and routes them to the relevant backend logic.
+4. **Authentication & Middleware:** The backend uses its authentication configuration and middleware layer to support request handling and security.
+5. **Data Layer:** Mongoose provides the interface between the backend and MongoDB for database operations.
+6. **Response:** The backend returns the relevant response to the frontend, which updates the interface.
+
+The frontend and backend are maintained as separate applications, while Docker Compose provides a unified local development setup.
+
+### Key Engineering Decisions & Trade-Offs
+
+#### 1. Separating Frontend and Backend
+
+- **Decision:** Organized the application into independent frontend and backend directories.
+- **Rationale:** Keeping presentation and server-side responsibilities separate makes the application easier to understand, develop, and maintain.
+- **Outcome:** I gained practical experience with frontend-backend communication and the role of an API layer in a full-stack application.
+
+#### 2. MongoDB with Mongoose
+
+- **Decision:** Used MongoDB with Mongoose for database connectivity and data modeling.
+- **Rationale:** I wanted hands-on experience with a document-oriented database and an ODM rather than keeping application data and backend logic tightly coupled.
+- **Outcome:** Learned how a backend connects to a database and performs operations through structured models.
+
+#### 3. JWT-Based Authentication
+
+- **Decision:** Incorporated JWT access-token and refresh-token configuration into the backend authentication setup.
+- **Rationale:** Authentication is a core backend responsibility, and working with token-based authentication helped me understand how authenticated application requests are managed.
+- **Outcome:** Gained practical exposure to token configuration and the supporting concepts around authentication, cookies, and password hashing.
+
+#### 4. Docker Compose for Local Development
+
+- **Decision:** Used Docker Compose to define the frontend and backend services.
+- **Rationale:** Running multiple application services together makes local development more consistent and helps clarify how independently maintained services work together.
+- **Outcome:** Gained exposure to containerized development and multi-service application setup.
+
+### Key Learnings
+
+CineVault helped me move beyond learning backend concepts theoretically and apply them while building a working application.
+
+- Understood the responsibilities of a backend server and how APIs connect the client with server-side functionality.
+- Gained practical experience with Express routing, middleware, and request handling.
+- Learned how MongoDB and Mongoose fit into backend data persistence.
+- Explored JWT-based authentication and supporting security concepts.
+- Understood how frontend and backend applications communicate.
+- Gained experience configuring and running multiple services with Docker Compose.
+- Took the project from a backend-focused learning exercise to a deployed full-stack application.
+
+The biggest takeaway was understanding that a full-stack application is more than its interface. The backend, database, authentication, and communication between application layers are equally important in making the product work.
